@@ -1,0 +1,38 @@
+# Build results
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+
+# Visual Studio user-specific files
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Visual Studio cache/options files
+.vs/
+*.pidb
+*.svclog
+*.cache
+
+# .NET Core / NuGet
+project.lock.json
+project.fragment.lock.json
+artifacts/
+Packages/
+*.nupkg
+
+# User-specific ASP.NET MVC / app settings
+appsettings.Development.json
+appsettings.Local.json
+
+# Test results & coverage
+*.coverage
+*.coveragexml
+TestResults/
+[Tt]est[Rr]esult*/
+
+# OS generated files
+.DS_Store
+Thumbs.db
