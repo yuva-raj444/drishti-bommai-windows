@@ -1,5 +1,7 @@
 # LuckyCharm — Fixed Top-Right Hamsa Lanyard
 
+![LuckyCharm screenshot](<Assets/Screenshot (266).png>)
+
 This build matches the requested hanging behavior:
 
 - Hamsa is the default charm.
